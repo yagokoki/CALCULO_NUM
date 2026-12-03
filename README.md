@@ -6,7 +6,7 @@ Dra. Raquel Lobosco
 
 ## Alunos: 
 Yago Peixoto Koki | 164009
-Gabriel Lira Silva | 177062
+
 
 ## Linguagem utilizada: Python
 
